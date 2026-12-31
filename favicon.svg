@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <mask id="mooncut">
+      <rect width="64" height="64" fill="black"/>
+      <circle cx="32" cy="33" r="17" fill="white"/>
+      <circle cx="41" cy="26" r="15" fill="black"/>
+    </mask>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a0f1f"/>
+  <circle cx="32" cy="33" r="17" fill="#f3dca8" mask="url(#mooncut)"/>
+  <circle cx="48" cy="46" r="1.7" fill="#d9b36a"/>
+  <circle cx="16" cy="20" r="1.2" fill="#f6efe0" opacity=".8"/>
+  <circle cx="50" cy="16" r="1.1" fill="#f6efe0" opacity=".6"/>
+</svg>
